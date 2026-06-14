@@ -58,7 +58,7 @@ SoulSync prioritizes user privacy and secure handling of emotional wellness data
 ## 👨‍💻 Team
 
 - Yashovadhan Chauhan
-- Aryan Bajpai
+
 
 ## 📜 License
 
